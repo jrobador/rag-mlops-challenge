@@ -1,0 +1,166 @@
+{
+  "test_questions": [
+    {
+      "question": "¿Qué es el matrimonio según el Código Civil?",
+      "expected_indicators": ["unión", "dos personas", "efectos jurídicos"],
+      "reference": "El matrimonio es la unión de dos personas que se celebra de conformidad con las disposiciones del Código. Produce efectos jurídicos entre los cónyuges y respecto de terceros.",
+      "topic": "definición"
+    },
+    {
+      "question": "¿Qué efectos produce el matrimonio?",
+      "expected_indicators": ["efectos jurídicos", "cónyuges", "terceros"],
+      "reference": "El matrimonio produce efectos jurídicos entre los cónyuges y respecto de terceros.",
+      "topic": "definición"
+    },
+    {
+      "question": "¿El Código permite el matrimonio entre personas del mismo sexo?",
+      "expected_indicators": ["igualdad", "igual sexo", "distinto"],
+      "reference": "Sí. Ninguna norma puede ser interpretada en el sentido de limitar o restringir la igualdad de derechos y obligaciones de los integrantes del matrimonio, sea constituido por dos personas de distinto o igual sexo.",
+      "topic": "definición"
+    },
+    {
+      "question": "¿Cuáles son los requisitos esenciales del matrimonio?",
+      "expected_indicators": ["consentimiento", "contrayentes", "autoridad competente", "impedimentos"],
+      "reference": "Los requisitos esenciales son: el consentimiento de ambos contrayentes expresado personal y conjuntamente ante la autoridad competente, y la ausencia de impedimentos dirimentes.",
+      "topic": "definición"
+    },
+    {
+      "question": "¿Se puede poner condiciones o plazos al consentimiento matrimonial?",
+      "expected_indicators": ["modalidad", "plazo", "condición", "no expresado"],
+      "reference": "No. El consentimiento matrimonial no puede someterse a modalidad alguna. Cualquier plazo, condición o cargo se tiene por no expresado, sin que ello afecte la validez del matrimonio.",
+      "topic": "definición"
+    },
+    {
+      "question": "¿En qué idioma se puede expresar el consentimiento matrimonial?",
+      "expected_indicators": ["cualquier idioma", "intérprete"],
+      "reference": "Los contrayentes pueden expresar su consentimiento en cualquier idioma, pero si la autoridad competente no lo entiende, debe utilizarse un intérprete.",
+      "topic": "definición"
+    },
+    {
+      "question": "¿Cuáles son los impedimentos dirimentes para contraer matrimonio?",
+      "expected_indicators": ["parentesco", "edad", "matrimonio anterior", "impedimentos"],
+      "reference": "Los impedimentos dirimentes son: el parentesco en línea recta, el parentesco entre hermanos, la afinidad en línea recta, el matrimonio anterior mientras subsista, haber sido condenado por homicidio doloso de uno de los cónyuges, tener menos de dieciocho años, y la falta de salud mental que impida el discernimiento.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Puede casarse una persona con un familiar en línea recta?",
+      "expected_indicators": ["parentesco", "línea recta", "impedimento"],
+      "reference": "No. El parentesco en línea recta en todos los grados, cualquiera que sea el origen del vínculo, es un impedimento dirimente para contraer matrimonio.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Pueden contraer matrimonio dos hermanos?",
+      "expected_indicators": ["hermanos", "bilaterales", "unilaterales", "impedimento"],
+      "reference": "No. El parentesco entre hermanos bilaterales y unilaterales, cualquiera que sea el origen del vínculo, es un impedimento dirimente para contraer matrimonio.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Es la afinidad un impedimento para el matrimonio?",
+      "expected_indicators": ["afinidad", "línea recta", "impedimento"],
+      "reference": "Sí. La afinidad en línea recta en todos los grados es un impedimento dirimente para contraer matrimonio.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Puede casarse alguien que ya está casado?",
+      "expected_indicators": ["matrimonio anterior", "subsista", "impedimento"],
+      "reference": "No. El matrimonio anterior, mientras subsista, es un impedimento dirimente para contraer matrimonio.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Qué edad mínima se requiere para casarse?",
+      "expected_indicators": ["dieciocho", "18", "16", "dispensa"],
+      "reference": "Se requiere tener dieciocho años. El menor de 16 años puede casarse previa dispensa judicial. El que haya cumplido 16 años puede hacerlo con autorización de sus representantes legales o, a falta de esta, con dispensa judicial.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Puede un menor de 16 años contraer matrimonio?",
+      "expected_indicators": ["16", "dispensa judicial", "menor"],
+      "reference": "Sí, pero necesita una dispensa judicial previa. El menor de edad que no haya cumplido los 16 años puede contraer matrimonio previa dispensa judicial.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Puede casarse una persona con problemas de salud mental?",
+      "expected_indicators": ["salud mental", "dispensa judicial", "discernimiento"],
+      "reference": "Sí, previa dispensa judicial. La falta permanente o transitoria de salud mental que impide el discernimiento para el acto matrimonial es un impedimento, pero puede contraerse matrimonio con dispensa judicial.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Qué requisitos debe cumplir la dispensa judicial para menores de edad?",
+      "expected_indicators": ["excepcional", "entrevista", "madurez", "juez"],
+      "reference": "La dispensa debe ser otorgada con carácter excepcional y fundarse en razones que justifiquen la conveniencia del matrimonio. El juez debe mantener una entrevista personal con los futuros contrayentes y sus representantes legales, y evaluar la edad y el grado de madurez alcanzados.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Qué sucede si se celebra un matrimonio con impedimentos dirimentes?",
+      "expected_indicators": ["nulidad", "impugnado", "cónyuges", "Ministerio Público"],
+      "reference": "El matrimonio celebrado con impedimentos puede ser impugnado por nulidad. La nulidad puede ser demandada por cualquiera de los cónyuges, por terceros con interés legítimo, y por el Ministerio Público.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Quiénes pueden oponerse a la celebración del matrimonio?",
+      "expected_indicators": ["cónyuge", "ascendientes", "descendientes", "hermanos", "Ministerio Público"],
+      "reference": "Pueden oponerse: el cónyuge de quien quiere contraer otro matrimonio, los ascendientes, descendientes y hermanos de los futuros esposos, y el Ministerio Público cuando tenga conocimiento de impedimentos.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Cuál es el procedimiento para oponerse a un matrimonio?",
+      "expected_indicators": ["oficial público", "Registro", "juez competente"],
+      "reference": "La oposición se presenta al oficial público del Registro del Estado Civil. Este da conocimiento a los contrayentes. Si niegan el impedimento, el oficial remite la oposición al juez competente, quien resuelve por el procedimiento más breve.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Puede cualquier persona denunciar impedimentos matrimoniales?",
+      "expected_indicators": ["cualquier persona", "denunciar", "Ministerio Público"],
+      "reference": "Sí. Cualquier persona puede denunciar la existencia de impedimentos desde el inicio de las diligencias previas hasta la celebración del matrimonio, ante el Ministerio Público para que deduzca la oposición correspondiente.",
+      "topic": "impedimentos"
+    },
+    {
+      "question": "¿Dónde debe celebrarse el matrimonio?",
+      "expected_indicators": ["oficial público", "Registro", "domicilio"],
+      "reference": "El matrimonio debe celebrarse ante el oficial público del Registro del Estado Civil y Capacidad de las Personas que corresponda al domicilio de cualquiera de los contrayentes.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Qué documentos deben presentar los contrayentes antes de casarse?",
+      "expected_indicators": ["identidad", "edad", "declaración jurada", "impedimento"],
+      "reference": "Deben presentar: copia de documentación de identidad, documentación de edad, declaración jurada de que no hay impedimentos, declaración de si tienen hijos, y si hubo matrimonio anterior, el documento que acredite su disolución o nulidad.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Qué debe contener el acta de celebración del matrimonio?",
+      "expected_indicators": ["fecha", "nombre", "testigos", "contrayentes"],
+      "reference": "El acta debe contener: fecha del acto, datos de los comparecientes (nombre, edad, documento, estado civil, nacionalidad, profesión, domicilio), datos de los padres, lugar de celebración, dispensa si corresponde, mención de oposición, declaración de los contrayentes y del oficial público, datos de los testigos, y declaración sobre convención matrimonial.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Cuántos testigos se requieren para la celebración del matrimonio?",
+      "expected_indicators": ["dos testigos", "traductor", "intérprete"],
+      "reference": "Se requieren dos testigos. Si uno o ambos contrayentes ignoran el idioma nacional, deben ser asistidos por un traductor público matriculado o un intérprete de reconocida idoneidad.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Qué es el matrimonio a distancia?",
+      "expected_indicators": ["contrayente ausente", "consentimiento", "autoridad competente", "noventa días"],
+      "reference": "El matrimonio a distancia es aquel en el cual el contrayente ausente expresa su consentimiento personalmente ante la autoridad competente del lugar en que se encuentra. La documentación del consentimiento solo puede ser ofrecida dentro de los noventa días de su otorgamiento.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Dónde se considera celebrado un matrimonio a distancia?",
+      "expected_indicators": ["lugar", "consentimiento", "perfecciona"],
+      "reference": "El matrimonio a distancia se considera celebrado en el lugar donde se presta el consentimiento que perfecciona el acto.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Qué es el matrimonio en artículo de muerte?",
+      "expected_indicators": ["peligro de muerte", "formalidades", "certificado", "médico"],
+      "reference": "El oficial público puede celebrar matrimonio prescindiendo de todas o algunas formalidades cuando se justifique que alguno de los contrayentes se encuentra en peligro de muerte, con certificado médico o, donde no lo hay, con la declaración de dos personas.",
+      "topic": "celebración"
+    },
+    {
+      "question": "¿Dónde debe inscribirse el matrimonio después de su celebración?",
+      "expected_indicators": ["inscribir", "libro", "Registro"],
+      "reference": "El oficial público debe inscribir el matrimonio en el libro de matrimonios del Registro del Estado Civil y Capacidad de las Personas. Si se celebró con dispensa de edad, debe comunicarlo al Registro de Protección de Personas Menores de Edad.",
+      "topic": "celebración"
+    }
+  ]
+}
